@@ -1,0 +1,82 @@
+* { box-sizing: border-box; }
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f0f2f5;
+}
+header {
+    padding: 50px 0;
+    background-color: #382d2d;
+}
+h1, h2 {
+    color: #846b6b;
+    text-align: center;
+    margin: 0;
+}
+h2 { margin-top: 10px; }
+.wrapper {
+    display: flex;
+    min-height: 60vh;
+}
+nav {
+    width: 120px;
+    background-color: #333333;
+}
+ul { margin: 0; padding: 0; }
+ul li { list-style-type: none; }
+a { text-decoration: none; }
+nav a {
+    display: block;
+    color: #ffffff;
+    line-height: 4em;
+    font-weight: bold;
+    text-align: center;
+}
+nav li a:hover {
+    color: #ffcc00;
+    background-color: #444444;
+}
+main {
+    flex: 1;
+    padding: 20px;
+}
+main p {
+    font-size: 16px;
+    line-height: 1.3;
+    color: #222222;
+}
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+    align-items: center;
+    min-height: 50vh;
+}
+.shape {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-weight: bold;
+    text-align: center;
+    font-size: 16px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease;
+}
+.shape:hover { transform: scale(1.05); }
+.rectangle { width: 200px; height: 100px; background: linear-gradient(135deg, #ff6b6b, #f79a9a); }
+.square { width: 120px; height: 120px; background: linear-gradient(135deg, #e497f1, #bb08ad); }
+.circle { width: 130px; height: 130px; border-radius: 50%; background: linear-gradient(135deg, #7bc5e8, #07cee0); }
+.oval { width: 180px; height: 100px; border-radius: 50%; background: linear-gradient(135deg, #e9cf81, #fab005); }
+.weird-shape { width: 140px; height: 140px; border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%; background: linear-gradient(135deg, #cd59eb, #9a0cd6); }
+footer {
+    background-color: #4c4343;
+    padding: 20px 0;
+    text-align: center;
+}
+footer p {
+    margin: 0;
+    font-size: 16px;
+    color: #d9cfcf;
+}
